@@ -21,7 +21,7 @@ import view.Window;
 public class Game {
     //Controller
 
-    private static int baseSpeed = 2;
+    private static int baseSpeed = 20;
     private static long speedEffectEndTime = 0; // thời điểm hiệu ứng kết thúc
     private static boolean isSpeedChanged = false;
     private static Thread speedTimer;

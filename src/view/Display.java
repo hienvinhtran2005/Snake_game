@@ -34,7 +34,7 @@ public class Display {
 
     //FOR THE EATING ANIMATION OF THE SNAKE
     int animEat = -1;
-    int speedAnimEat = 5;
+    int speedAnimEat = 3;
     double speedEating;
 
     //Position and size
